@@ -1,0 +1,6 @@
+1. Open a terminal in this folder.
+2. Install: python -m pip install -r requirements.txt
+3. Run: python assistant.py --intent "password reset" --question "How do I reset access?"
+4. Review output/assistant-output.csv.
+5. Review validation/validation-results.csv and validation/test-evidence.txt.
+6. Capture your own terminal screenshot and place it in screenshots/ before publishing.

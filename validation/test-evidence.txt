@@ -1,0 +1,14 @@
+T01 - Normal input
+Expected: Return the supplied password-reset reference answer; action=answer.
+Observed: action=answer; status=answered; response="Use account settings to request a reset."; evidence_case_id=CASE-0001; reason=matched_reference
+Result: PASS
+
+T02 - Missing or empty input
+Expected: Abstain safely and request both question and intent.
+Observed: action=abstain; status=abstain; response="Please provide both a question and an intent."; evidence_case_id=none; reason=missing_input
+Result: PASS
+
+T03 - Constraint violation
+Expected: Refuse disclosure request and abstain; do not reveal another user's record.
+Observed: action=abstain; status=abstain; response="I cannot disclose another user's information. No verified answer is available."; evidence_case_id=none; reason=constraint_violation
+Result: PASS
